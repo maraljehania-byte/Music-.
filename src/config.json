@@ -1,0 +1,46 @@
+{
+  "token": "MTUxODIzNTU0MjkzNDc4NjA5OA.GtaJ3k.Plu-yXsMknldjf-HuAPMOCxna9TpfoZIKMaXwI",
+  "prefix": ".",
+  "ownerID": [
+    "534075325559341066"
+  ],
+  "SpotifyID": "85aab1d51a174aad9eed6d7989f530e6",
+  "SpotifySecret": "b2ad05aa725e434c88776a1be8eab6c",
+  "LastFmKey": "892ec4bdf3b1ea3aa74353988aaa4ee1",
+  "LastFmSecret": "ac670032b9e8f4f96734e8f413b9488c",
+  "color": "#00D4FF",
+  "logs": "1518301313581187304",
+  "node_source": "spsearch",
+  "links": {
+    "support": "https://discord.gg/z5zPzZEFS",
+    "invite": "https://discord.gg/z5zPzZEFS",
+    "guild": "https://discord.gg/z5zPzZEFS"
+  },
+  "Webhooks": {
+    "black": "",
+    "player_create": "https://discord.com/api/webhooks/1518250986152529940/ryuVvdjAus7P4n_4jrgQThQlHZcBRq_YnGsESxPacvr-dkU9SBOP5fDwdngD8JmlkJt0",
+    "player_delete": "https://discord.com/api/webhooks/1518250986152529940/ryuVvdjAus7P4n_4jrgQThQlHZcBRq_YnGsESxPacvr-dkU9SBOP5fDwdngD8JmlkJt0",
+    "guild_join": "https://discord.com/api/webhooks/1518250986152529940/ryuVvdjAus7P4n_4jrgQThQlHZcBRq_YnGsESxPacvr-dkU9SBOP5fDwdngD8JmlkJt0",
+    "guild_leave": "https://discord.com/api/webhooks/1518250986152529940/ryuVvdjAus7P4n_4jrgQThQlHZcBRq_YnGsESxPacvr-dkU9SBOP5fDwdngD8JmlkJt0",
+    "cmdrun": "https://discord.com/api/webhooks/1518250986152529940/ryuVvdjAus7P4n_4jrgQThQlHZcBRq_YnGsESxPacvr-dkU9SBOP5fDwdngD8JmlkJt0"
+  },
+"nodes": [
+  {
+    "name": "lava-v4.ajieblogs.eu.org",
+    "url": "lava-v4.ajieblogs.eu.org:443",
+    "auth": "https://dsc.gg/ajidevserver",
+    "secure": true
+  }
+],
+"node_options": {
+  "moveOnDisconnect": true,
+  "resume": true,
+  "resumeTimeout": 60,
+  "resumeByLibrary": true,
+  "reconnectTries": 15,
+  "reconnectInterval": 10,
+  "restTimeout": 60000,
+  "voiceConnectionTimeout": 30000,
+  "userAgent": "L7N"
+}
+}
